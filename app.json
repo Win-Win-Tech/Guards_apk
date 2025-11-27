@@ -18,7 +18,7 @@
         "backgroundColor": "#ffffff"
       },
       "googleServicesFile": "./google-services.json",
-      "package": "evergreen.mobile.app"
+      "package": "com.evergreen.mobile.evergreen"
     },
     "web": {
       "bundler": "metro",
